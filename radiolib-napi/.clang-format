@@ -1,0 +1,16 @@
+BasedOnStyle: LLVM
+BraceWrapping:
+  AfterFunction: true         
+  AfterControlStatement: false 
+  AfterNamespace: false        
+  AfterClass: false            
+  AfterEnum: false             
+  AfterStruct: false           
+BinPackArguments: false
+AlignOperands: DontAlign
+BreakBeforeBinaryOperators: false
+ColumnLimit: 10000  # Adjust to your preferred width
+BinPackParameters: false
+AllowShortFunctionsOnASingleLine: None
+AlwaysBreakTemplateDeclarations: true
+BreakBeforeBraces: Custom
