@@ -463,13 +463,26 @@ Use of RoHS-compliant commercial modules where available. WEEE recycling and pro
 ## 16. Licensing and Usage Rights
 
 ### Chosen open hardware license
-GNU General Public License v3.0 (GPLv3), applied to the MOSIC design files, documentation, and associated software/firmware where applicable.
+The MOSIC software, firmware, documentation, and other eligible project materials are licensed under the European Union Public Licence, version 1.2 (EUPL-1.2).
 
+Hardware design files are covered by the EUPL-1.2 only where the licence is legally applicable to those materials. Any third-party components remain subject to their original licences.
 ### Attribution requirements
-Reuse, modification, and redistribution should credit the original authors and organization, e.g. “Fragkopoulos, M. et al., AltSol,” and preserve copyright notices and license information.
+Reuse, modification, and redistribution must preserve all applicable copyright notices, authorship information, licence notices, and references to the EUPL-1.2.
+
+Appropriate attribution should be provided to the original authors and organisation, for example:
+
+“Fragkopoulos, M. et al., AltSol.”
+
+Any modified version should clearly identify the changes made and must not imply endorsement by the original authors or organisation.
 
 ### Commercial use permissions
-Commercial use is permitted under GPLv3, provided that redistributed modified versions remain under the same license and include the corresponding source/design materials required by the license.
+Commercial use is permitted under the EUPL-1.2.
+
+Where the software, firmware, or covered derivative works are distributed or made available in a manner covered by the licence, the corresponding source code and relevant modifications must be made available in accordance with the EUPL-1.2.
+
+Redistributed copies must include the EUPL-1.2 licence text, preserve the required notices, and comply with the licence’s reciprocity and source-availability obligations.
+
+Third-party libraries, hardware components, and other dependencies retain their respective licences and must be used and redistributed in compliance with those separate terms.
 
 ## 17. Reproducibility and Validation
 
