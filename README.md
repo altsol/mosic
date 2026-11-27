@@ -1,4 +1,4 @@
-# Open Hardware Documentation Template
+# Open Hardware Documentation
 
 ## 1. Hardware Identification
 
@@ -525,3 +525,21 @@ Support email/Issue tracker: [ma.fragkopoulos@gmail.com](mailto:ma.fragkopoulos@
 Original code in this repository is licensed under the European Union
 Public Licence, version 1.2 (`EUPL-1.2`).
 [![License: EUPL-1.2](https://img.shields.io/badge/License-EUPL--1.2-blue.svg)](LICENSE)
+
+---
+
+---
+
+<p align="center">
+  <a href="https://european-union.europa.eu/">
+    <img src="https://rea.ec.europa.eu/sites/default/files/styles/embed_medium/public/2026-10/eu_funded_en_0.jpg?itok=fI6Otcjw" alt="Funded by the European Union" width="300">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://horizon-openagri.eu/">
+    <img src="https://raw.githubusercontent.com/agstack/OpenAgri-UserDashboard/main/public/logo.png" alt="OpenAgri" width="180">
+  </a>
+</p>
+
+---
+
+*This ADS is part of a sub-project that has received funding from the European Union's Horizon Europe research and innovation programme under project OpenAgri (grant agreement No 101134083)*
